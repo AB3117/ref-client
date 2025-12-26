@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Company>SICK System Engineering AG</Company>
+    <Authors>SICK System Engineering AG</Authors>
+    <Product>TEMS Platform</Product>
+    <Version>3.0.2</Version>
+    <Copyright>© 2018-2020 SICK System Engineering AG. All rights reserved</Copyright>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <Description>TEMS Info reference client implementation</Description>
+    <RootNamespace>Ectn.Utilities.TemsInfo</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Schemas\TemsInfoConfiguration.xsd" />
+  </ItemGroup>
+</Project>
